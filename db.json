@@ -1,0 +1,44 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "image": "https://picsum.photos/300/200?random=1",
+            "name": "Vintage Leather Wallet",
+            "title": "Handcrafted Genuine Leather Wallet",
+            "description": "A durable and stylish wallet made from 100% genuine leather. Perfect for everyday use.",
+            "price": 4000
+        },
+        {
+            "id": "2",
+            "image": "https://picsum.photos/300/200?random=2",
+            "name": "Wireless Headphones",
+            "title": "Noise Cancelling Over-Ear Headphones",
+            "description": "Enjoy crystal-clear sound with advanced noise cancellation and 20-hour battery life.",
+            "price": 129.99
+        },
+        {
+            "id": "3",
+            "image": "https://picsum.photos/300/200?random=3",
+            "name": "Smartwatch Pro X",
+            "title": "Fitness Tracker with Heart Rate Monitor",
+            "description": "Track your health, monitor your sleep, and stay connected with this sleek smartwatch.",
+            "price": 199.99
+        },
+        {
+            "id": "4",
+            "image": "https://picsum.photos/300/200?random=4",
+            "name": "Eco-Friendly Water Bottle",
+            "title": "Reusable Stainless Steel Bottle",
+            "description": "Keep your drinks hot or cold for hours with this eco-friendly, leak-proof bottle.",
+            "price": 24.99
+        },
+        {
+            "id": "5",
+            "image": "https://picsum.photos/300/200?random=5",
+            "name": "Minimalist Desk Lamp",
+            "title": "LED Touch-Control Reading Lamp",
+            "description": "A modern LED lamp with adjustable brightness and touch controls, perfect for your workspace.",
+            "price": 39.99
+        }
+    ]
+}
